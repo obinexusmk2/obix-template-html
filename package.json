@@ -1,0 +1,25 @@
+{
+  "name": "obix-template-html",
+  "version": "0.1.0",
+  "description": "OBIX Heart UX — vanilla HTML/CSS/JS starter. No build step, no framework.",
+  "author": "OBINexus <okpalan@protonmail.com>",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev":   "npx serve . --listen 3001",
+    "lint":  "npx eslint app.js"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "obix": {
+    "template": "html",
+    "paradigm": "data-oriented",
+    "policy":   "#NoGhosting",
+    "docs":     "docs/OBIX_COMPONENT_DOCUMENTATION_PART1.md"
+  }
+}
